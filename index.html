@@ -1,0 +1,595 @@
+<!DOCTYPE html>
+
+<html lang="kk">
+
+<head>
+
+<meta name="google-site-verification" content="nonjlUHZik6OSfkbxCKguH3qFK0PSf8uBMSnzU6M660" />
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title data-i18n="metaTitle">«Ыбырай Алтынсарин» білім беру орталығы</title>
+
+<meta name="description" content="Подготовка школьников к поступлению в НИШ, БИЛ и РФМШ в Туркестане.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600;700;800;900&family=Manrope:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          navy: { 950: '#0B1E3D', 900: '#102A4C', 800: '#163863' },
+          blue: { 600: '#1F4FA0', 500: '#2C63C4', 100: '#E7EEFB', 50: '#F3F7FD' },
+          gold: { 500: '#D9A62E', 400: '#E8BE55' },
+          paper: '#F9FAFC',
+          ink: { DEFAULT: '#12172B', soft: '#51586B' },
+        },
+        fontFamily: {
+          display: ['Unbounded', 'system-ui', 'sans-serif'],
+          body: ['Manrope', 'system-ui', 'sans-serif'],
+          mono: ['"JetBrains Mono"', 'monospace'],
+        },
+      }
+    }
+  }
+</script>
+ 
+<style>
+  :root { scroll-behavior: smooth; }
+  body { font-family: 'Manrope', system-ui, sans-serif; background: #F9FAFC; color: #12172B; }
+  h1, h2, h3, .font-display { font-family: 'Unbounded', system-ui, sans-serif; }
+  .font-mono-num { font-family: 'JetBrains Mono', monospace; font-variant-numeric: tabular-nums; }
+ 
+  .grid-paper {
+    background-image:
+      linear-gradient(rgba(31,79,160,0.07) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(31,79,160,0.07) 1px, transparent 1px);
+    background-size: 28px 28px;
+  }
+ 
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+  }
+ 
+  .card-lift { transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease; }
+  .card-lift:hover { transform: translateY(-6px); box-shadow: 0 20px 40px -12px rgba(11,30,61,0.18); }
+ 
+  .cta-btn { transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease; }
+  .cta-btn:hover { transform: translateY(-2px); box-shadow: 0 12px 24px -8px rgba(217,166,46,0.5); }
+  .cta-btn:active { transform: translateY(0); }
+ 
+  .nav-link { position: relative; text-align: center; }
+  .nav-link::after {
+    content: ''; position: absolute; left: 0; bottom: -4px; width: 0; height: 2px;
+    background: #D9A62E; transition: width 0.25s ease;
+  }
+  .nav-link:hover::after { width: 100%; }
+ 
+  a:focus-visible, button:focus-visible {
+    outline: 3px solid #D9A62E; outline-offset: 2px; border-radius: 4px;
+  }
+ 
+  /* ===== Brand-accurate social icons (footer) ===== */
+  .social-icons-container a {
+    opacity: 1 !important;
+    background-color: rgba(255,255,255,0.08);
+    transition: transform 0.2s ease, background-color 0.2s ease;
+  }
+  .social-icons-container a:hover {
+    transform: translateY(-2px) scale(1.06);
+    background-color: rgba(255,255,255,0.14);
+  }
+ 
+  /* WhatsApp — official brand green */
+  .icon-whatsapp { color: #25D366; }
+ 
+  /* Instagram — the icon path itself is filled with a gradient (defined inline in its <defs>),
+     this class only sets a same-family fallback color for older browsers */
+  .icon-instagram { color: #d6249f; }
+ 
+  /* TikTok — white glyph with the two brand neon edges (cyan + pink), since text-shadow
+     doesn't apply to SVG; drop-shadow gives the equivalent effect on the icon shape */
+  .icon-tiktok {
+    color: #ffffff;
+    filter: drop-shadow(1.5px 0px 0px #00f2fe) drop-shadow(-1.5px 0px 0px #fe0979);
+  }
+</style>
+</head>
+ 
+<body class="bg-paper text-ink">
+ 
+<header class="sticky top-0 z-50 bg-navy-950/95 backdrop-blur border-b border-white/10">
+  <div class="max-w-7xl mx-auto px-5 sm:px-8">
+    <div class="flex items-center justify-between h-16 sm:h-20 gap-4">
+      
+      <a href="#top" class="flex items-center gap-3 shrink-0">
+        <div class="w-10 h-10 bg-white rounded-lg flex items-center justify-center p-0.5 shrink-0 overflow-hidden">
+          <img src="https://scontent.cdninstagram.com/v/t51.2885-19/476206028_3486025731704464_2457248147438066267_n.jpg?stp=dst-jpg_s150x150_tt6&_nc_cat=106&ccb=7-5&_nc_sid=f7ccc5&efg=eyJ2ZW5jb2RlX3RhZyI6InByb2ZpbGVfcGljLnd3dy44MTkuQzMifQ%3D%3D&_nc_ohc=z-1eIPWzfs8Q7kNvwFop6_w&_nc_oc=AdpTAo3mAe05Uq32JYw3drSiA-qTQs7MUTBilzatbgu6Tfrfxq-Uw1eNAReAI5Vd9M8&_nc_zt=24&_nc_ht=scontent.cdninstagram.com&_nc_ss=7b689&oh=00_AQF7TW8VQ5IIzErXhsce_HJ4-54TZGW25jVujAPL84aZNA&oe=6A7D4ED1" 
+               alt="Логотип «Ыбырай Алтынсарин»"
+               class="w-full h-full object-contain" onerror="this.outerHTML='<span class=\'text-2xl\'>📚</span>'">
+        </div>
+        <span class="flex flex-col leading-none">
+          <span class="font-display font-extrabold text-white text-base sm:text-lg tracking-tight">Ыбырай Алтынсарин</span>
+          <span class="text-[10px] sm:text-xs text-blue-100/70 font-medium tracking-wide uppercase mt-0.5" data-i18n="subtitle">Білім беру орталығы</span>
+        </span>
+      </a>
+ 
+      <nav class="hidden lg:flex flex-1 justify-center items-center gap-5 xl:gap-8 text-sm font-semibold text-white/90 px-4">
+        <a href="#programs" class="nav-link whitespace-nowrap" data-i18n="navPrograms">Бағдарламалар</a>
+        <a href="#clubs" class="nav-link whitespace-nowrap" data-i18n="navClubs">Үйірмелер</a>
+        <a href="#schools" class="nav-link whitespace-nowrap" data-i18n="navSchools">Мектептер мен Пәндер</a>
+        <a href="#reviews" class="nav-link whitespace-nowrap" data-i18n="navReviews">Пікірлер</a>
+        <a href="#contacts" class="nav-link whitespace-nowrap" data-i18n="navContacts">Байланыс</a>
+      </nav>
+ 
+      <div class="flex items-center gap-3 sm:gap-4 shrink-0">
+        
+        <!-- Dropdown Смена языка -->
+        <div class="relative inline-block text-left" id="lang-dropdown-container">
+          <button type="button" class="inline-flex justify-center items-center w-full rounded-xl border border-white/20 px-3 py-1.5 bg-white/10 text-sm font-semibold text-white hover:bg-white/20 focus:outline-none transition-colors" id="lang-menu-button" aria-expanded="true" aria-haspopup="true" onclick="toggleLangDropdown()">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvHA4Y2wu0-agNEfZ_jvYVMuiM4pwEVy-pVKwM9kNbkw&s=10" id="current-lang-img" class="w-5 h-5 rounded-full mr-2 object-cover" alt="Lang">
+            <span id="current-lang-text">Қаз</span>
+            <svg class="-mr-1 ml-1.5 h-4 w-4 text-white/70" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
+              <path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd" />
+            </svg>
+          </button>
+ 
+          <div class="origin-top-right absolute right-0 mt-2 w-28 rounded-xl shadow-[0_10px_25px_-5px_rgba(11,30,61,0.5)] bg-white ring-1 ring-black ring-opacity-5 focus:outline-none hidden transition-all overflow-hidden" role="menu" aria-orientation="vertical" aria-labelledby="lang-menu-button" tabindex="-1" id="lang-dropdown-menu">
+            <div class="py-1" role="none">
+              <button class="text-navy-950 hover:bg-blue-50 hover:text-blue-600 block w-full text-left px-4 py-2 text-sm font-medium flex items-center gap-2 transition-colors" role="menuitem" tabindex="-1" onclick="setLanguage('en')">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjuue12SjVy79odBWjFQISA-1eJrWLNXsztXAKllUdag&s=10" class="w-5 h-5 rounded-full object-cover"> Eng
+              </button>
+              <button class="text-navy-950 hover:bg-blue-50 hover:text-blue-600 block w-full text-left px-4 py-2 text-sm font-medium flex items-center gap-2 transition-colors" role="menuitem" tabindex="-1" onclick="setLanguage('ru')">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRs-OWIaE9OR3K9YMFBYVgLitRVjDDpapsnoGfo7UjpyQ&s=10" class="w-5 h-5 rounded-full object-cover"> Рус
+              </button>
+              <button class="text-navy-950 hover:bg-blue-50 hover:text-blue-600 block w-full text-left px-4 py-2 text-sm font-medium flex items-center gap-2 transition-colors" role="menuitem" tabindex="-1" onclick="setLanguage('kz')">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvHA4Y2wu0-agNEfZ_jvYVMuiM4pwEVy-pVKwM9kNbkw&s=10" class="w-5 h-5 rounded-full object-cover"> Қаз
+              </button>
+            </div>
+          </div>
+        </div>
+ 
+        <a href="https://wa.me/77776360000?text=Саламатсыз ба! Сабақтар туралы білгім келеді" target="_blank" rel="noopener"
+           class="cta-btn hidden sm:inline-flex items-center gap-2 bg-gold-500 hover:bg-gold-400 text-navy-950 font-bold text-sm px-5 py-2.5 rounded-full">
+          <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M17.6 6.32A7.85 7.85 0 0 0 12.05 4a7.94 7.94 0 0 0-6.87 11.9L4 20l4.2-1.1a7.9 7.9 0 0 0 3.85 1h.01a7.94 7.94 0 0 0 5.54-13.58ZM12.05 18.53a6.6 6.6 0 0 1-3.36-.92l-.24-.14-2.5.66.67-2.44-.16-.25a6.58 6.58 0 1 1 5.6 3.09Zm3.6-4.93c-.2-.1-1.17-.58-1.35-.64-.18-.07-.31-.1-.44.1-.13.19-.5.64-.62.77-.11.13-.23.15-.42.05-.2-.1-.83-.31-1.58-.98-.58-.52-.98-1.16-1.09-1.36-.11-.19-.01-.3.09-.4.09-.09.2-.23.3-.35.1-.11.13-.19.2-.32.06-.13.03-.24-.02-.34-.05-.1-.44-1.06-.6-1.45-.16-.38-.32-.33-.44-.34h-.38c-.13 0-.34.05-.52.24-.18.19-.68.66-.68 1.6 0 .95.69 1.87.79 2 .1.13 1.35 2.07 3.28 2.9.46.2.81.32 1.09.4.46.15.87.13 1.2.08.37-.06 1.17-.48 1.33-.94.16-.46.16-.86.11-.94-.05-.08-.18-.13-.38-.23Z"/></svg>
+          WhatsApp
+        </a>
+      </div>
+    </div>
+  </div>
+</header>
+ 
+<section id="top" class="relative bg-navy-950 overflow-hidden">
+  <div class="grid-paper absolute inset-0"></div>
+  <div class="absolute inset-0 bg-gradient-to-b from-navy-950/40 via-navy-950/85 to-navy-950"></div>
+ 
+  <div class="relative max-w-4xl mx-auto px-5 sm:px-8 pt-20 pb-28 sm:pt-28 sm:pb-36 flex flex-col items-center text-center">
+    
+    <h1 class="font-display font-extrabold text-white text-3xl sm:text-5xl lg:text-6xl leading-[1.15] mb-6" data-i18n="heroTitle">
+      Түркістанда <span class="text-gold-400">НЗМ, БИЛ және РФМШ</span> мектептеріне дайындық
+    </h1>
+    
+    <p class="text-blue-100/85 text-base sm:text-lg lg:text-xl leading-relaxed max-w-2xl mx-auto" data-i18n="heroDesc">
+      Балаңыздың әлеуетін үздік оқытушылармен бірге ашыңыз. Жоғары сынып оқушылары үшін <span class="text-white font-semibold">ҰБТ</span> және <span class="text-white font-semibold">IELTS</span> емтихандарына дайындаймыз.
+    </p>
+  </div>
+</section>
+ 
+<section id="reviews" class="relative -mt-12 sm:-mt-16 z-10 px-5 sm:px-8 scroll-mt-24">
+  <div class="max-w-4xl mx-auto bg-white border border-blue-100 rounded-2xl shadow-[0_20px_45px_-15px_rgba(11,30,61,0.25)] px-6 sm:px-10 py-6 sm:py-8">
+    <div class="flex flex-col sm:flex-row items-center gap-6 sm:gap-8">
+      <div class="font-mono-num font-bold text-5xl sm:text-6xl text-navy-950 leading-none">
+        4.9<span class="text-lg text-ink-soft font-medium">/5</span>
+      </div>
+      <div class="flex-1 text-center sm:text-left">
+        <div class="flex justify-center sm:justify-start gap-1 mb-2" aria-hidden="true">
+          <svg class="w-5 h-5 text-gold-500" fill="currentColor" viewBox="0 0 20 20"><path d="M10 1l2.6 5.9 6.4.6-4.8 4.3 1.4 6.3L10 15l-5.6 3.1L5.8 11.8 1 7.5l6.4-.6L10 1z"/></svg>
+          <svg class="w-5 h-5 text-gold-500" fill="currentColor" viewBox="0 0 20 20"><path d="M10 1l2.6 5.9 6.4.6-4.8 4.3 1.4 6.3L10 15l-5.6 3.1L5.8 11.8 1 7.5l6.4-.6L10 1z"/></svg>
+          <svg class="w-5 h-5 text-gold-500" fill="currentColor" viewBox="0 0 20 20"><path d="M10 1l2.6 5.9 6.4.6-4.8 4.3 1.4 6.3L10 15l-5.6 3.1L5.8 11.8 1 7.5l6.4-.6L10 1z"/></svg>
+          <svg class="w-5 h-5 text-gold-500" fill="currentColor" viewBox="0 0 20 20"><path d="M10 1l2.6 5.9 6.4.6-4.8 4.3 1.4 6.3L10 15l-5.6 3.1L5.8 11.8 1 7.5l6.4-.6L10 1z"/></svg>
+          <svg class="w-5 h-5 text-gold-500" fill="currentColor" viewBox="0 0 20 20"><path d="M10 1l2.6 5.9 6.4.6-4.8 4.3 1.4 6.3L10 15l-5.6 3.1L5.8 11.8 1 7.5l6.4-.6L10 1z"/></svg>
+        </div>
+        <p class="text-ink font-semibold text-sm sm:text-base" data-i18n="reviewCount">135 расталған ата-аналар пікірі</p>
+        
+        <div class="mt-3 inline-flex items-center gap-3 bg-blue-50/80 border border-blue-100 rounded-xl px-4 py-2">
+          <span class="font-mono-num font-extrabold text-2xl text-blue-600 leading-none">93%</span>
+          <span class="text-ink-soft text-xs sm:text-sm font-medium leading-snug text-left" data-i18n="statText">оқушыларымыз НЗМ және БИЛ мектептеріне оқуға түсті</span>
+        </div>
+      </div>
+    </div>
+ 
+    <div class="flex flex-col sm:flex-row gap-3 mt-6 pt-6 border-t border-blue-100">
+      <a href="https://2gis.kz/turkestan/geo/70000001097211693/68.274804,43.275006" target="_blank" rel="noopener"
+         class="cta-btn flex-1 inline-flex items-center justify-center gap-2 bg-blue-600 hover:bg-blue-500 text-white font-semibold text-sm px-5 py-3 rounded-full">
+        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+        <span data-i18n="btn2gis">2GIS-тегі пікірлерді көру</span>
+      </a>
+      
+      <a href="https://www.instagram.com/s/aGlnaGxpZ2h0OjE4MDU1NTE0NzQ3NTg1NzU2?story_media_id=3656272467973997707_68746094106&igsh=MTcyOXlnZTZjYWF2Yw==" target="_blank" rel="noopener"
+         class="cta-btn flex-1 inline-flex items-center justify-center gap-2 border border-blue-600 text-blue-600 hover:bg-blue-600 hover:text-white font-semibold text-sm px-5 py-3 rounded-full">
+        <span data-i18n="btnResults">Нәтижелеріміз</span>
+      </a>
+    </div>
+  </div>
+</section>
+ 
+<section id="programs" class="max-w-6xl mx-auto px-5 sm:px-8 pt-20 pb-16 scroll-mt-20">
+  <div class="max-w-xl mb-12">
+    <span class="font-mono-num text-xs font-bold tracking-widest uppercase text-blue-600" data-i18n="progSub">Біздің бағдарламалар</span>
+    <h2 class="font-display font-bold text-2xl sm:text-3xl text-navy-950 mt-3" data-i18n="progTitle">Сыныптар бойынша оқыту бағдарламасы</h2>
+  </div>
+ 
+  <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
+    <!-- 4-6 классы -->
+    <div class="card-lift bg-white border border-blue-100 rounded-2xl p-7">
+      <div class="w-12 h-12 rounded-xl bg-blue-100 flex items-center justify-center mb-5 overflow-hidden">
+        <img src="https://cdn-icons-png.flaticon.com/128/14989/14989197.png" alt="4-6 сыныптар" class="w-7 h-7 object-contain">
+      </div>
+      <h3 class="font-display font-bold text-lg text-navy-950 mb-2">4–6 сыныптар</h3>
+      <p class="text-ink-soft text-sm leading-relaxed" data-i18n="p46Desc">База қалыптастыру: математика, логика және оқу сауаттылығы — НЗМ мен БИЛ-ге түсудің алғашқы қадамы.</p>
+    </div>
+ 
+    <!-- 7-9 классы -->
+    <div class="card-lift bg-white border border-blue-100 rounded-2xl p-7">
+      <div class="w-12 h-12 rounded-xl bg-blue-100 flex items-center justify-center mb-5 overflow-hidden">
+        <img src="https://cdn-icons-png.flaticon.com/128/4924/4924508.png" alt="7-9 сыныптар" class="w-7 h-7 object-contain">
+      </div>
+      <h3 class="font-display font-bold text-lg text-navy-950 mb-2">7–9 сыныптар</h3>
+      <p class="text-ink-soft text-sm leading-relaxed" data-i18n="p79Desc">НЗМ, БИЛ және РФМШ мектептеріне қарқынды дайындық: тереңдетілген математика, физика және күрделі есептер.</p>
+    </div>
+ 
+    <!-- 10-11 классы -->
+    <div class="card-lift bg-white border border-blue-100 rounded-2xl p-7">
+      <div class="w-12 h-12 rounded-xl bg-blue-100 flex items-center justify-center mb-5 overflow-hidden">
+        <img src="https://cdn-icons-png.flaticon.com/128/123/123402.png" alt="10-11 сыныптар" class="w-7 h-7 object-contain">
+      </div>
+      <h3 class="font-display font-bold text-lg text-navy-950 mb-2">10–11 сыныптар</h3>
+      <p class="text-ink-soft text-sm leading-relaxed" data-i18n="p1011Desc">ҰБТ-ға бейіндік пәндер бойынша мақсатты дайындық және олимпиадаларға әзірлік.</p>
+    </div>
+ 
+    <!-- IELTS -->
+    <div class="card-lift bg-white border border-blue-100 rounded-2xl p-7">
+      <div class="w-12 h-12 rounded-xl bg-blue-100 flex items-center justify-center mb-5 overflow-hidden">
+        <!-- Добавлен класс mix-blend-multiply чтобы убрать белый фон картинки на синем квадрате -->
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyE4e6CuQzlFsXjM0S3pclq0cUUxLBH_-gbepzsaxa6w&s=10" alt="IELTS" class="w-8 h-8 object-contain mix-blend-multiply">
+      </div>
+      <h3 class="font-display font-bold text-lg text-navy-950 mb-2">IELTS</h3>
+      <p class="text-ink-soft text-sm leading-relaxed" data-i18n="ieltsDesc">Халықаралық IELTS емтиханына 4 модуль бойынша толық дайындық: Listening, Reading, Writing, Speaking.</p>
+    </div>
+  </div>
+</section>
+ 
+<section id="clubs" class="bg-blue-50/50 border-y border-blue-100 py-20 scroll-mt-20">
+  <div class="max-w-6xl mx-auto px-5 sm:px-8">
+    <div class="max-w-xl mb-12">
+      <span class="font-mono-num text-xs font-bold tracking-widest uppercase text-blue-600" data-i18n="clubSub">Спорт және Даму</span>
+      <h2 class="font-display font-bold text-2xl sm:text-3xl text-navy-950 mt-2" data-i18n="clubTitle">Біздің үйірмелер мен секциялар</h2>
+      <p class="text-ink-soft text-sm sm:text-base mt-3" data-i18n="clubDesc">Оқушыларымыздың интеллектуалды және физикалық тұрғыда жан-жақты дамуы үшін арнайы үйірмелер ұсынамыз.</p>
+    </div>
+ 
+    <div class="grid md:grid-cols-3 gap-8">
+      <div class="card-lift bg-white border border-blue-100 rounded-2xl p-8 flex flex-col justify-between">
+        <div>
+          <div class="w-16 h-16 rounded-2xl bg-gold-500/10 text-gold-500 flex items-center justify-center text-3xl mb-6">
+            ♟️
+          </div>
+          <h3 class="font-display font-bold text-xl text-navy-950 mb-3" data-i18n="chessTitle">Шахмат үйірмесі</h3>
+          <p class="text-ink-soft text-sm leading-relaxed" data-i18n="chessDesc">Логикалық ойлауды, стратегиялық жоспарлауды және зейінді шоғырландыруды дамытады. Математикалық есептерді жылдам шығаруға көмектеседі.</p>
+        </div>
+        <div class="mt-6 pt-4 border-t border-gray-100">
+          <span class="inline-block text-xs font-bold text-blue-600 bg-blue-50 px-3 py-1 rounded-full" data-i18n="clubAgeAll">Барлық жасқа</span>
+        </div>
+      </div>
+ 
+      <div class="card-lift bg-white border border-blue-100 rounded-2xl p-8 flex flex-col justify-between">
+        <div>
+          <div class="w-16 h-16 rounded-2xl bg-blue-100 text-blue-600 flex items-center justify-center text-3xl mb-6">
+            🏐
+          </div>
+          <h3 class="font-display font-bold text-xl text-navy-950 mb-3" data-i18n="volleyballTitle">Волейбол секциясы</h3>
+          <p class="text-ink-soft text-sm leading-relaxed" data-i18n="volleyballDesc">Коммандалық жұмысты, реакция жылдамдығын және денсаулықты нығайтады. Сабақтан кейінгі белсенді демалыс пен сергудің үздік жолы.</p>
+        </div>
+        <div class="mt-6 pt-4 border-t border-gray-100">
+          <span class="inline-block text-xs font-bold text-blue-600 bg-blue-50 px-3 py-1 rounded-full" data-i18n="clubAgeMiddle">5–11 сыныптар</span>
+        </div>
+      </div>
+ 
+      <div class="card-lift bg-white border border-blue-100 rounded-2xl p-8 flex flex-col justify-between">
+        <div>
+          <div class="w-16 h-16 rounded-2xl bg-emerald-100 text-emerald-600 flex items-center justify-center text-3xl mb-6">
+            ⚽
+          </div>
+          <h3 class="font-display font-bold text-xl text-navy-950 mb-3" data-i18n="footballTitle">Футбол секциясы</h3>
+          <p class="text-ink-soft text-sm leading-relaxed" data-i18n="footballDesc">Төзімділік, көшбасшылық қасиет пен спорттық рухты қалыптастырады. Оқушылардың физикалық белсенділігін арттырады.</p>
+        </div>
+        <div class="mt-6 pt-4 border-t border-gray-100">
+          <span class="inline-block text-xs font-bold text-blue-600 bg-blue-50 px-3 py-1 rounded-full" data-i18n="clubAgeMiddle">5–11 сыныптар</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+ 
+<section id="schools" class="max-w-6xl mx-auto px-5 sm:px-8 py-16">
+  <div class="max-w-xl mb-8">
+    <span class="font-mono-num text-xs font-bold tracking-widest uppercase text-blue-600" data-i18n="schoolSub">Арнайы мектептер</span>
+    <h2 class="font-display font-bold text-2xl sm:text-3xl text-navy-950 mt-2" data-i18n="schoolTitle">Тапсыратын мектептер мен пәндер</h2>
+  </div>
+ 
+  <div class="grid md:grid-cols-3 gap-6">
+    <div class="card-lift bg-white border border-blue-100 rounded-2xl p-6 flex flex-col items-center text-center">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT7jwlWfULXTOJ_u-vK7NjjOi8Z9JPD4uauVOpAOGW19Q&s=10" alt="НИШ" class="w-20 h-20 object-contain mb-4">
+      <h3 class="font-display font-bold text-xl text-navy-950 mb-2">НИШ (НЗМ)</h3>
+      <p class="text-xs text-blue-600 font-bold uppercase tracking-wider mb-2" data-i18n="subjHeader">Тапсыратын пәндері:</p>
+      <p class="text-sm text-ink-soft font-semibold leading-relaxed" data-i18n="nishSubjects">
+        Математика, Сандық Сипаттама, Жаратылыстану, Орыс тілі, Қазақ тілі, Ағылшын тілі
+      </p>
+    </div>
+ 
+    <div class="card-lift bg-white border border-blue-100 rounded-2xl p-6 flex flex-col items-center text-center">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQc8FjcBKgI8a8kovKsCSszcHGKrfBedthX2Yasp5cXJQ&s=10" alt="БИЛ" class="w-20 h-20 object-contain mb-4">
+      <h3 class="font-display font-bold text-xl text-navy-950 mb-2">БИЛ</h3>
+      <p class="text-xs text-blue-600 font-bold uppercase tracking-wider mb-2" data-i18n="subjHeader">Тапсыратын пәндері:</p>
+      <p class="text-sm text-ink-soft font-semibold leading-relaxed" data-i18n="bilSubjects">
+        Математика, Логика, Оқу сауаттылығы
+      </p>
+    </div>
+ 
+    <div class="card-lift bg-white border border-blue-100 rounded-2xl p-6 flex flex-col items-center text-center">
+      <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeuSZ_ShYtgI-Rn1p1ZacW5lqT-KsxlAMACm6r1bgb7w&s=10" alt="РФМШ" class="w-20 h-20 object-contain mb-4">
+      <h3 class="font-display font-bold text-xl text-navy-950 mb-2">РФМШ</h3>
+      <p class="text-xs text-blue-600 font-bold uppercase tracking-wider mb-2" data-i18n="subjHeader">Тапсыратын пәндері:</p>
+      <p class="text-sm text-ink-soft font-semibold leading-relaxed" data-i18n="rfmshSubjects">
+        Математика
+      </p>
+    </div>
+  </div>
+</section>
+ 
+<footer id="contacts" class="bg-navy-950 border-t border-white/10">
+  <div class="max-w-6xl mx-auto px-5 sm:px-8 py-14 grid sm:grid-cols-2 lg:grid-cols-3 gap-10">
+ 
+    <div>
+      <span class="font-display font-extrabold text-white text-lg">Ыбырай Алтынсарин</span>
+      <p class="text-blue-100/60 text-sm mt-3 leading-relaxed" data-i18n="footerDesc">НЗМ, БИЛ және РФМШ мектептеріне дайындайтын білім беру орталығы.</p>
+      
+      <!-- Иконки соцсетей в фирменных цветах: WhatsApp зелёный, Instagram — градиент, TikTok — белый с неоновой окантовкой -->
+      <div class="social-icons-container flex gap-3 mt-5">
+        <a href="https://wa.me/77776360000" target="_blank" rel="noopener" aria-label="WhatsApp" class="w-10 h-10 rounded-full flex items-center justify-center">
+          <svg class="icon-whatsapp w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M17.6 6.32A7.85 7.85 0 0 0 12.05 4a7.94 7.94 0 0 0-6.87 11.9L4 20l4.2-1.1a7.9 7.9 0 0 0 3.85 1h.01a7.94 7.94 0 0 0 5.54-13.58ZM12.05 18.53a6.6 6.6 0 0 1-3.36-.92l-.24-.14-2.5.66.67-2.44-.16-.25a6.58 6.58 0 1 1 5.6 3.09Zm3.6-4.93c-.2-.1-1.17-.58-1.35-.64-.18-.07-.31-.1-.44.1-.13.19-.5.64-.62.77-.11.13-.23.15-.42.05-.2-.1-.83-.31-1.58-.98-.58-.52-.98-1.16-1.09-1.36-.11-.19-.01-.3.09-.4.09-.09.2-.23.3-.35.1-.11.13-.19.2-.32.06-.13.03-.24-.02-.34-.05-.1-.44-1.06-.6-1.45-.16-.38-.32-.33-.44-.34h-.38c-.13 0-.34.05-.52.24-.18.19-.68.66-.68 1.6 0 .95.69 1.87.79 2 .1.13 1.35 2.07 3.28 2.9.46.2.81.32 1.09.4.46.15.87.13 1.2.08.37-.06 1.17-.48 1.33-.94.16-.46.16-.86.11-.94-.05-.08-.18-.13-.38-.23Z"/></svg>
+        </a>
+        <a href="https://www.instagram.com/altynsarin.mektebi?igsh=MTA5cjgxb201MXJnMA==" target="_blank" rel="noopener" aria-label="Instagram" class="w-10 h-10 rounded-full flex items-center justify-center">
+          <svg class="icon-instagram w-5 h-5" viewBox="0 0 24 24">
+            <defs>
+              <radialGradient id="igGradient" cx="30%" cy="107%" r="150%">
+                <stop offset="0%" stop-color="#fdf497"/>
+                <stop offset="5%" stop-color="#fdf497"/>
+                <stop offset="45%" stop-color="#fd5949"/>
+                <stop offset="60%" stop-color="#d6249f"/>
+                <stop offset="90%" stop-color="#285AEB"/>
+              </radialGradient>
+            </defs>
+            <path fill="url(#igGradient)" d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/>
+          </svg>
+        </a>
+        <a href="https://www.tiktok.com/@altynsarin.mektebi?_r=1&_t=ZS-98iEfCF9vBB" target="_blank" rel="noopener" aria-label="TikTok" class="w-10 h-10 rounded-full flex items-center justify-center">
+          <svg class="icon-tiktok w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.24-1.76.19-3.58 1.15-5.06 1.12-1.7 2.97-2.88 4.99-3.14V12.8c-1.37.11-2.65.94-3.35 2.14-.52.88-.73 1.95-.51 2.95.28 1.25 1.14 2.37 2.3 2.93 1.34.66 2.99.64 4.29-.11.87-.51 1.49-1.36 1.72-2.35.12-.51.13-1.04.13-1.57V.02h4.22z"/></svg>
+        </a>
+      </div>
+    </div>
+ 
+    <div>
+      <h4 class="font-display font-bold text-white mb-4" data-i18n="footerAddress">Мекенжай</h4>
+      <a href="https://2gis.kz/turkestan/geo/70000001097211693/68.274804,43.275006" target="_blank" rel="noopener" class="text-blue-100/60 text-sm hover:text-white transition-colors flex items-start gap-2">
+        <svg class="w-4 h-4 mt-0.5 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+        <span>Түркістан қ.,<br>Егеменді көшесі, 18<br><span class="text-gold-500 font-medium" data-i18n="footer2gis">2GIS арқылы көру</span></span>
+      </a>
+    </div>
+ 
+    <div>
+      <h4 class="font-display font-bold text-white mb-4" data-i18n="footerContacts">Байланыс</h4>
+      <div class="space-y-3">
+        <a href="tel:+77776360000" class="text-blue-100/60 text-sm hover:text-white transition-colors flex items-center gap-2">
+          <svg class="w-4 h-4 shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/></svg>
+          <span class="font-mono-num">+7 (777) 636 00 00</span>
+        </a>
+      </div>
+    </div>
+ 
+  </div>
+</footer>
+ 
+<script>
+  const translations = {
+    kz: {
+      metaTitle: "«Ыбырай Алтынсарин» білім беру орталығы",
+      subtitle: "Білім беру орталығы",
+      navPrograms: "Бағдарламалар",
+      navClubs: "Үйірмелер",
+      navSchools: "Мектептер мен Пәндер",
+      navReviews: "Пікірлер",
+      navContacts: "Байланыс",
+      heroTitle: "Түркістанда <span class='text-gold-400'>НЗМ, БИЛ және РФМШ</span> мектептеріне дайындық",
+      heroDesc: "Балаңыздың әлеуетін үздік оқытушылармен бірге ашыңыз. Жоғары сынып оқушылары үшін <span class='text-white font-semibold'>ҰБТ</span> және <span class='text-white font-semibold'>IELTS</span> емтихандарына дайындаймыз.",
+      reviewCount: "135 расталған ата-аналар пікірі",
+      statText: "оқушыларымыз НЗМ және БИЛ мектептеріне оқуға түсті",
+      btn2gis: "2GIS-тегі пікірлерді көру",
+      btnResults: "Нәтижелеріміз",
+      progSub: "Біздің бағдарламалар",
+      progTitle: "Сыныптар бойынша оқыту бағдарламасы",
+      p46Desc: "База қалыптастыру: математика, логика және оқу сауаттылығы — НЗМ мен БИЛ-ге түсудің алғашқы қадамы.",
+      p79Desc: "НЗМ, БИЛ және РФМШ мектептеріне қарқынды дайындық: тереңдетілген математика, физика және күрделі есептер.",
+      p1011Desc: "ҰБТ-ға бейіндік пәндер бойынша мақсатты дайындық және олимпиадаларға әзірлік.",
+      ieltsDesc: "Халықаралық IELTS емтиханына 4 модуль бойынша толық дайындық: Listening, Reading, Writing, Speaking.",
+      clubSub: "Спорт және Даму",
+      clubTitle: "Біздің үйірмелер мен секциялар",
+      clubDesc: "Оқушыларымыздың интеллектуалды және физикалық тұрғыда жан-жақты дамуы үшін арнайы үйірмелер ұсынамыз.",
+      chessTitle: "Шахмат үйірмесі",
+      chessDesc: "Логикалық ойлауды, стратегиялық жоспарлауды және зейінді шоғырландыруды дамытады. Математикалық есептерді жылдам шығаруға көмектеседі.",
+      clubAgeAll: "Барлық жасқа",
+      volleyballTitle: "Волейбол секциясы",
+      volleyballDesc: "Коммандалық жұмысты, реакция жылдамдығын және денсаулықты нығайтады. Сабақтан кейінгі белсенді демалыс пен сергудің үздік жолы.",
+      clubAgeMiddle: "5–11 сыныптар",
+      footballTitle: "Футбол секциясы",
+      footballDesc: "Төзімділік, көшбасшылық қасиет пен спорттық рухты қалыптастырады. Оқушылардың физикалық белсенділігін арттырады.",
+      schoolSub: "Арнайы мектептер",
+      schoolTitle: "Тапсыратын мектептер мен пәндер",
+      subjHeader: "Тапсыратын пәндері:",
+      nishSubjects: "Математика, Сандық Сипаттама, Жаратылыстану, Орыс тілі, Қазақ тілі, Ағылшын тілі",
+      bilSubjects: "Математика, Логика, Оқу сауаттылығы",
+      rfmshSubjects: "Математика",
+      footerDesc: "НЗМ, БИЛ және РФМШ мектептеріне дайындайтын білім беру орталығы.",
+      footerAddress: "Мекенжай",
+      footer2gis: "2GIS арқылы көру",
+      footerContacts: "Байланыс"
+    },
+    ru: {
+      metaTitle: "Образовательный центр «Ыбырай Алтынсарин»",
+      subtitle: "Образовательный центр",
+      navPrograms: "Программы",
+      navClubs: "Кружки",
+      navSchools: "Школы и Предметы",
+      navReviews: "Отзывы",
+      navContacts: "Контакты",
+      heroTitle: "Подготовка в школы <span class='text-gold-400'>НИШ, БИЛ и РФМШ</span> в Туркестане",
+      heroDesc: "Раскройте потенциал вашего ребенка с лучшими преподавателями. Подготавливаем старшеклассников к <span class='text-white font-semibold'>ЕНТ</span> и <span class='text-white font-semibold'>IELTS</span>.",
+      reviewCount: "135 подтвержденных отзывов родителей",
+      statText: "наших учеников поступили в НИШ и БИЛ",
+      btn2gis: "Смотреть отзывы в 2GIS",
+      btnResults: "Наши результаты",
+      progSub: "Наши программы",
+      progTitle: "Программа обучения по классам",
+      p46Desc: "Формирование базы: математика, логика и грамотность чтения — первый шаг к поступлению в НИШ и БИЛ.",
+      p79Desc: "Интенсивная подготовка в НИШ, БИЛ и РФМШ: углубленная математика, физика и сложные задачи.",
+      p1011Desc: "Целевая подготовка к ЕНТ по профильным предметам и подготовка к олимпиадам.",
+      ieltsDesc: "Полная подготовка к международному экзамену IELTS по 4 модулям: Listening, Reading, Writing, Speaking.",
+      clubSub: "Спорт и Развитие",
+      clubTitle: "Наши кружки и секции",
+      clubDesc: "Мы предлагаем специальные кружки для всестороннего интеллектуального и физического развития наших учеников.",
+      chessTitle: "Шахматный кружок",
+      chessDesc: "Развивает логическое мышление, стратегическое планирование и концентрацию внимания. Помогает быстро решать математические задачи.",
+      clubAgeAll: "Для всех возрастов",
+      volleyballTitle: "Секция волейбола",
+      volleyballDesc: "Укрепляет командную работу, скорость реакции и здоровье. Лучший способ активного отдыха после уроков.",
+      clubAgeMiddle: "5–11 классы",
+      footballTitle: "Секция футбола",
+      footballDesc: "Формирует выносливость, лидерские качества и спортивный дух. Повышает физическую активность учащихся.",
+      schoolSub: "Специализированные школы",
+      schoolTitle: "Школы и предметы для поступления",
+      subjHeader: "Предметы для сдачи:",
+      nishSubjects: "Математика, Количественные характеристики, Естествознание, Русский язык, Казахский язык, Английский язык",
+      bilSubjects: "Математика, Логика, Грамотность чтения",
+      rfmshSubjects: "Математика",
+      footerDesc: "Образовательный центр по подготовке в школы НИШ, БИЛ и РФМШ.",
+      footerAddress: "Адрес",
+      footer2gis: "Посмотреть в 2GIS",
+      footerContacts: "Контакты"
+    },
+    en: {
+      metaTitle: "Ibyrai Altynsarin Educational Center",
+      subtitle: "Educational Center",
+      navPrograms: "Programs",
+      navClubs: "Clubs",
+      navSchools: "Schools & Subjects",
+      navReviews: "Reviews",
+      navContacts: "Contacts",
+      heroTitle: "Preparation for <span class='text-gold-400'>NIS, BIL and RFMS</span> in Turkistan",
+      heroDesc: "Unlock your child's potential with the best teachers. We prepare high school students for <span class='text-white font-semibold'>UNT</span> and <span class='text-white font-semibold'>IELTS</span> exams.",
+      reviewCount: "135 verified parent reviews",
+      statText: "of our students enrolled in NIS and BIL",
+      btn2gis: "See reviews on 2GIS",
+      btnResults: "Our Results",
+      progSub: "Our Programs",
+      progTitle: "Training program by grades",
+      p46Desc: "Building the foundation: mathematics, logic, and reading literacy — the first step to entering NIS and BIL.",
+      p79Desc: "Intensive preparation for NIS, BIL, and RFMS: advanced math, physics, and complex problems.",
+      p1011Desc: "Targeted UNT preparation in core subjects and Olympiad training.",
+      ieltsDesc: "Complete preparation for the international IELTS exam across 4 modules: Listening, Reading, Writing, Speaking.",
+      clubSub: "Sports & Development",
+      clubTitle: "Our clubs and sections",
+      clubDesc: "We offer special clubs for the comprehensive intellectual and physical development of our students.",
+      chessTitle: "Chess Club",
+      chessDesc: "Develops logical thinking, strategic planning, and concentration. Helps in solving mathematical problems quickly.",
+      clubAgeAll: "All ages",
+      volleyballTitle: "Volleyball Section",
+      volleyballDesc: "Strengthens teamwork, reaction speed, and health. The best way for active recreation after classes.",
+      clubAgeMiddle: "Grades 5–11",
+      footballTitle: "Football Section",
+      footballDesc: "Builds endurance, leadership qualities, and sportsmanship. Increases students' physical activity.",
+      schoolSub: "Specialized Schools",
+      schoolTitle: "Target schools and subjects",
+      subjHeader: "Required subjects:",
+      nishSubjects: "Mathematics, Quantitative Characteristics, Science, Russian, Kazakh, English",
+      bilSubjects: "Mathematics, Logic, Reading Literacy",
+      rfmshSubjects: "Mathematics",
+      footerDesc: "Educational center preparing for NIS, BIL, and RFMS schools.",
+      footerAddress: "Address",
+      footer2gis: "View on 2GIS",
+      footerContacts: "Contacts"
+    }
+  };
+ 
+  function toggleLangDropdown() {
+    const menu = document.getElementById('lang-dropdown-menu');
+    menu.classList.toggle('hidden');
+  }
+ 
+  // Закрываем меню при клике вне его области
+  document.addEventListener('click', (e) => {
+    const container = document.getElementById('lang-dropdown-container');
+    const menu = document.getElementById('lang-dropdown-menu');
+    if (container && !container.contains(e.target) && menu) {
+      menu.classList.add('hidden');
+    }
+  });
+ 
+  function setLanguage(lang) {
+    const t = translations[lang];
+    if (!t) return;
+ 
+    // Обновляем тексты на сайте
+    document.querySelectorAll('[data-i18n]').forEach(el => {
+      const key = el.getAttribute('data-i18n');
+      if (t[key]) {
+        el.innerHTML = t[key];
+      }
+    });
+ 
+    document.title = t.metaTitle;
+ 
+    // Данные для обновления кнопки меню
+    const langData = {
+      en: { text: 'Eng', img: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSjuue12SjVy79odBWjFQISA-1eJrWLNXsztXAKllUdag&s=10' },
+      ru: { text: 'Рус', img: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRs-OWIaE9OR3K9YMFBYVgLitRVjDDpapsnoGfo7UjpyQ&s=10' },
+      kz: { text: 'Қаз', img: 'https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRvHA4Y2wu0-agNEfZ_jvYVMuiM4pwEVy-pVKwM9kNbkw&s=10' }
+    };
+ 
+    // Обновляем саму кнопку
+    const currentBtnText = document.getElementById('current-lang-text');
+    const currentBtnImg = document.getElementById('current-lang-img');
+    if (currentBtnText && currentBtnImg && langData[lang]) {
+      currentBtnText.textContent = langData[lang].text;
+      currentBtnImg.src = langData[lang].img;
+    }
+ 
+    // Скрываем меню после выбора
+    const menu = document.getElementById('lang-dropdown-menu');
+    if(menu) menu.classList.add('hidden');
+ 
+    localStorage.setItem('selectedLang', lang);
+  }
+ 
+  document.addEventListener('DOMContentLoaded', () => {
+    const savedLang = localStorage.getItem('selectedLang') || 'kz';
+    setLanguage(savedLang);
+  });
+</script>
+</body>
+</html>
